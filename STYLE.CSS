@@ -1,0 +1,27 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#0b0c10;color:#f1f1f1;line-height:1.6}
+header{display:flex;flex-direction:column;align-items:center;background:#0b0c10;padding:1.5rem 0;border-bottom:3px solid #d4af37}
+.logo{width:120px;border-radius:10px}
+.tagline{font-style:italic;color:#d4af37;margin-top:.3rem}
+nav{margin-top:1rem}
+nav a{color:#f1f1f1;text-decoration:none;margin:0 .7rem;font-weight:600}
+nav a:hover{color:#d4af37}
+
+#hero{background:linear-gradient(135deg,#0b0c10 0%,#1a1a2e 50%,#d4af37 100%);
+text-align:center;padding:5rem 2rem;animation:fadeIn 2s ease-in}
+#hero h1{font-size:2rem;margin-bottom:1rem}
+#hero button{background:#d4af37;color:#0b0c10;border:none;padding:1rem 2rem;
+font-weight:bold;border-radius:30px;cursor:pointer;transition:.3s}
+#hero button:hover{background:#f1f1f1;color:#0b0c10}
+
+section{padding:3rem 2rem;text-align:center}
+.service{background:#1a1a1a;margin:1rem auto;padding:1.5rem;border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,.3);max-width:400px}
+form{display:flex;flex-direction:column;max-width:400px;margin:1rem auto}
+form input,form textarea{margin:.5rem 0;padding:.8rem;border:none;border-radius:6px}
+form button{background:#d4af37;color:#0b0c10;padding:.8rem;border:none;border-radius:6px;font-weight:bold;cursor:pointer}
+form button:hover{background:#f1f1f1}
+
+footer{background:#0b0c10;text-align:center;padding:1rem;border-top:2px solid #d4af37}
+
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
